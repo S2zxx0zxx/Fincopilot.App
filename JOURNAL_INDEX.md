@@ -10,6 +10,11 @@ Published dates use India Standard Time (IST). Titles are maintained from the pu
 
 ### November 2026
 
+- **30 Nov 2026 · Hindi** — [कर्ज जल्दी कैसे खत्म करें और परिवार को आर्थिक जोखिम से कैसे बचाएं?](https://thepaisajournal.blogspot.com/2026/11/blog-post_30.html)
+- **30 Nov 2026 · English** — [How to Automate Savings When Your Income Is Irregular](https://thepaisajournal.blogspot.com/2026/11/automate-savings-irregular-income-india.html)
+- **30 Nov 2026 · Hindi** — [Online खरीदारी में पैसे कैसे बचाएं? 30 दिन का नियम और सही कीमत पहचानने का तरीका](https://thepaisajournal.blogspot.com/2026/11/online-shopping-money-saving-30-day-rule-hindi.html)
+- **30 Nov 2026 · Hindi** — [₹25,000 की सैलरी का बजट कैसे बनाएं? महीने भर पैसे संभालने का आसान तरीका](https://thepaisajournal.blogspot.com/2026/11/25000-salary-monthly-budget-hindi.html)
+- **30 Nov 2026 · English** — [UPI or Credit Card? A Practical Guide to Spending Without Debt](https://thepaisajournal.blogspot.com/2026/11/upi-vs-credit-card-spending-without-debt.html)
 - **21 Nov 2026 · English** — [Investing in Yourself on a Small Salary: A 90-Day Skill and Income Growth Plan](https://thepaisajournal.blogspot.com/2026/11/investing-in-yourself-on-small-salary.html)
 - **20 Nov 2026 · Hindi** — [Nifty 50, Midcap और Smallcap Index Fund क्या हैं? SIP शुरू करने से पहले Risk समझें](https://thepaisajournal.blogspot.com/2026/11/nifty50-midcap-smallcap-index-fund-risk-hindi.html)
 - **20 Nov 2026 · English** — [Can a ₹3,000 SIP Become ₹40 Crore? The Compounding Maths Behind Big Claims](https://thepaisajournal.blogspot.com/2026/11/3000-sip-40-crore-compounding-maths.html)
