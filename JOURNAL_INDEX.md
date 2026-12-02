@@ -8,6 +8,10 @@ Published dates use India Standard Time (IST). Titles are maintained from the pu
 
 ## All published articles
 
+### December 2026
+
+- **01 Dec 2026 · English** — [The Patient Investor’s Guide to Compounding, Index Funds and Real Risk](https://thepaisajournal.blogspot.com/2026/12/patient-investing-compounding-index-funds-risk-guide.html)
+- **01 Dec 2026 · English** — [You Cannot Cut Every Expense: A 90-Day Plan to Grow Your Income](https://thepaisajournal.blogspot.com/2026/11/90-day-income-growth-plan-india.html)
 ### November 2026
 
 - **30 Nov 2026 · Hindi** — [कर्ज जल्दी कैसे खत्म करें और परिवार को आर्थिक जोखिम से कैसे बचाएं?](https://thepaisajournal.blogspot.com/2026/11/blog-post_30.html)

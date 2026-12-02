@@ -157,10 +157,10 @@ Practical money and everyday-life stories in Hindi, Hinglish and English. An ass
 
 ### Latest from the journal
 
+- [The Patient Investor’s Guide to Compounding, Index Funds and Real Risk](https://thepaisajournal.blogspot.com/2026/12/patient-investing-compounding-index-funds-risk-guide.html) · 01 Dec 2026 · English
+- [You Cannot Cut Every Expense: A 90-Day Plan to Grow Your Income](https://thepaisajournal.blogspot.com/2026/11/90-day-income-growth-plan-india.html) · 01 Dec 2026 · English
 - [कर्ज जल्दी कैसे खत्म करें और परिवार को आर्थिक जोखिम से कैसे बचाएं?](https://thepaisajournal.blogspot.com/2026/11/blog-post_30.html) · 30 Nov 2026 · Hindi
 - [How to Automate Savings When Your Income Is Irregular](https://thepaisajournal.blogspot.com/2026/11/automate-savings-irregular-income-india.html) · 30 Nov 2026 · English
 - [Online खरीदारी में पैसे कैसे बचाएं? 30 दिन का नियम और सही कीमत पहचानने का तरीका](https://thepaisajournal.blogspot.com/2026/11/online-shopping-money-saving-30-day-rule-hindi.html) · 30 Nov 2026 · Hindi
-- [₹25,000 की सैलरी का बजट कैसे बनाएं? महीने भर पैसे संभालने का आसान तरीका](https://thepaisajournal.blogspot.com/2026/11/25000-salary-monthly-budget-hindi.html) · 30 Nov 2026 · Hindi
-- [UPI or Credit Card? A Practical Guide to Spending Without Debt](https://thepaisajournal.blogspot.com/2026/11/upi-vs-credit-card-spending-without-debt.html) · 30 Nov 2026 · English
 
 <!-- THE_PAISA_JOURNAL:END -->
